@@ -52,7 +52,7 @@
         <dt>${L('Spent', 'खर्च')}</dt><dd>${D.money(s.cash)}</dd></dl></div>`);
     }
     $('#patro').innerHTML = h + cells.join('');
-    if (!animate) $('#patro').querySelectorAll('.cell>*').forEach(e => e.style.animation = 'none');
+    if (!animate) $('#patro').querySelectorAll('button.cell').forEach(e => e.style.animation = 'none');
   }
 
   function text() {

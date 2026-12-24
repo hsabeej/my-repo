@@ -31,8 +31,8 @@ button.cell:hover{background:var(--tint)}
 .cell .w{align-self:end;font-size:.9375rem;line-height:1.25}
 .cell svg{width:clamp(38px,4.6vw,66px);align-self:end}
 .cell.blank{background:var(--tint)}
-.cell>*{animation:ink .7s var(--ease) backwards;animation-delay:calc(var(--i)*22ms)}
-@keyframes ink{from{opacity:0;transform:translateY(6px)}}
+button.cell{animation:ink .5s var(--ease) backwards;animation-delay:calc(var(--i)*16ms)}
+@keyframes ink{from{opacity:.15}}
 .sheet{grid-column:1/-1;display:grid;grid-template-columns:minmax(180px,.8fr) 1.3fr 1.5fr;gap:1.5rem 3rem;align-items:center;background:var(--tint);padding:1.75rem 1.25rem;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
 .sheet h2{font-size:1.75rem;font-weight:700}.sheet p{margin-top:.4rem}
 .sheet svg{width:100%;max-width:260px}
