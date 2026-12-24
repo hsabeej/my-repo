@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dhalan: the site register for builders in Nepal</title>
+<meta name="description" content="Keep attendance, materials, cash, work and problems for every construction site, in Bikram Sambat dates, in Nepali or English, with or without signal.">
+<meta name="theme-color" content="#b5122b">
+<link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/site.css">
+<script src="js/common.js"></script><script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-ne="मुख्य भागमा जानुहोस्">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 8h56v13H4zM11 21h10v35H11zM43 21h10v35H43z" fill="currentColor"/></svg><span data-ne="ढलान">Dhalan</span></a>
+  <nav aria-label="Main">
+    <a href="#day" data-ne="एक दिन">A day on site</a>
+    <a href="#registers" data-ne="खाताहरू">The registers</a>
+    <a href="#questions" data-ne="प्रश्नहरू">Questions</a>
+  </nav>
+  <button class="lang" type="button" id="lang">नेपाली</button>
+  <a class="open" href="app.html" data-ne="खाता खोल्नुहोस्">Open the register</a>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="say">
+    <h1 data-ne="साइटको हरेक दिन, लेखिएको।">Every day on site, written down.</h1>
+    <div>
+      <p data-ne="ढलान नेपालका ठेकेदार, इन्जिनियर र घरधनीका लागि साइट खाता हो। हाजिरी, सामान, खर्च र काम, सबै मितिअनुसार एकै ठाउँमा।">Dhalan is a site register for contractors, engineers and owners in Nepal. Attendance, materials, cash and progress, kept by the date you actually use.</p>
+      <p class="acts"><a class="btn light" href="app.html" data-ne="आफ्नो साइट सुरु गर्नुहोस्">Start your site</a><a class="textlink" href="app.html?sample" data-ne="नमुना साइट हेर्नुहोस्">Look around a sample site</a></p>
+    </div>
+  </div>
+  <div class="patro">
+    <div class="patro-head">
+      <p class="month" id="p-month"></p>
+      <p class="cap" data-ne="नमुना साइट: भैंसेपाटीको घर, पहिलो तलाको ढलान। कुनै पनि दिन थिच्नुहोस्।">Sample site: a house in Bhaisepati, first-floor slab. Press any day to read it.</p>
+    </div>
+    <div class="grid" id="patro"></div>
+  </div>
+</section>
+
+<section class="day" id="day">
+  <div class="day-in">
+    <h2 data-ne="साँझसम्ममा दिनको रिपोर्ट आफैं तयार हुन्छ">By evening, the day has written its own report</h2>
+    <ol class="hours">
+      <li><time data-ne="बिहान ७:००">7:00</time><div><h3 data-ne="ठेकेदारले हाजिरी लिन्छन्">The thekedar takes attendance</h3><p data-ne="पूरा दिन, आधा दिन वा गयल। ओभरटाइम घण्टामा। ज्याला आफैं जोडिन्छ।">Full day, half day or absent, with overtime by the hour. Wages add up on their own.</p></div></li>
+      <li><time data-ne="११:१५">11:15</time><div><h3 data-ne="सिमेन्टको ट्रक आइपुग्छ">The cement truck arrives</h3><p data-ne="कति बोरा आयो, कति दरमा, लेख्नुहोस्। बाँकी मौज्दात तुरुन्तै देखिन्छ।">Write down the bags and the rate. The stock left on site is there the moment you save.</p></div></li>
+      <li><time data-ne="१४:३०">14:30</time><div><h3 data-ne="पम्प बिग्रिन्छ">The water pump fails</h3><p data-ne="समस्या लेख्नुहोस्, कति जरुरी हो छान्नुहोस्। समाधान नभएसम्म सूचीमा रहन्छ।">Log the problem and how urgent it is. It stays on the list until somebody fixes it.</p></div></li>
+      <li><time data-ne="१७:४०">17:40</time><div><h3 data-ne="घरधनीले रिपोर्ट पाउँछन्">The owner gets the report</h3><p data-ne="एक थिचाइमा दिनको विवरण ह्वाट्सएपमा पठाउनुहोस्। फेरि टाइप गर्नु पर्दैन।">Send the day to WhatsApp in one press. Nobody types it out again.</p></div></li>
+    </ol>
+    <figure class="msg">
+      <figcaption data-ne="दर्ताले तयार पारेको रिपोर्ट, नमुना साइट">The report the register writes, from the sample site</figcaption>
+      <div id="msg"></div>
+    </figure>
+  </div>
+</section>
+
+<section class="regs" id="registers">
+  <h2 data-ne="पाँच कापीको काम, एउटै खातामा">Five notebooks, one register</h2>
+  <dl>
+    <div><dt><a href="app.html#people" data-ne="हाजिरी">Attendance</a></dt><dd data-ne="मिस्त्री, हेल्पर, डन्डी मिस्त्री: प्रत्येकको ज्याला, ओभरटाइम, पेश्की र तिर्न बाँकी रकम।">Mason, helper, bar bender: each person’s wage, overtime, what they have been paid and what you still owe.</dd></div>
+    <div><dt><a href="app.html#stock" data-ne="सामान">Materials</a></dt><dd data-ne="बोरा, के.जी., टिपर, क्यू.फिट। के आयो, के खपत भयो, के सकिन लाग्यो।">Bags, kilos, tippers, cubic feet. What came in, what was used and what is about to run out.</dd></div>
+    <div><dt><a href="app.html#cash" data-ne="खर्च">Cash</a></dt><dd data-ne="साइटमा आएको र गएको पैसा, शीर्षकअनुसार, बजेटसँग दाँजेर।">Money in and out of the site, by heading, measured against the budget.</dd></div>
+    <div><dt><a href="app.html#work" data-ne="काम">Work</a></dt><dd data-ne="हरेक कामको म्याद र प्रगति। ढिला भएको काम माथि देखिन्छ।">A due date and progress for every job. Whatever is late moves to the top.</dd></div>
+    <div><dt><a href="app.html#issues" data-ne="समस्या">Problems</a></dt><dd data-ne="के रोकियो, कहिलेदेखि, कति जरुरी।">What is stuck, since when and how urgent it is.</dd></div>
+  </dl>
+</section>
+
+<section class="here">
+  <h2 data-ne="यहाँको साइट जसरी चल्छ, त्यसरी नै">Built around how sites run here</h2>
+  <ul>
+    <li><b id="h-date"></b><span data-ne="मिति बिक्रम संवत्‌मा, ईस्वी मिति छेउमा।">Dates are Bikram Sambat, with the AD date beside them.</span></li>
+    <li><b id="h-lakh"></b><span data-ne="रकम लाख र करोडमा छुट्ट्याइएको।">Amounts are grouped in lakh and crore.</span></li>
+    <li><b data-ne="नेपाली / English">English / नेपाली</b><span data-ne="जुनसुकै बेला भाषा बदल्नुहोस्। अङ्क पनि सँगै बदलिन्छ।">Switch language whenever you like. The numerals switch too.</span></li>
+    <li><b data-ne="सिग्नल नभए पनि">No signal, no problem</b><span data-ne="एकपटक खोलेपछि इन्टरनेट बिना पनि चल्छ।">Once you have opened it, the register works without internet.</span></li>
+  </ul>
+</section>
+
+<section class="qs" id="questions">
+  <h2 data-ne="सुरु गर्नुअघि">Before you start</h2>
+  <div>
+    <details open><summary data-ne="मेरो विवरण कहाँ बस्छ?">Where is my data kept?</summary><p data-ne="तपाईंकै फोन वा कम्प्युटरको ब्राउजरमा। हामीकहाँ केही आउँदैन। ब्राउजरको डाटा मेटाए खाता पनि मेटिन्छ, त्यसैले बेलाबेला ब्याकअप फाइल राख्नुहोस्।">In the browser on your own phone or computer. Nothing is sent to us. Clearing the browser’s data clears the register too, so save a backup file now and then.</p></details>
+    <details><summary data-ne="दुई जनाले एउटै साइट चलाउन मिल्छ?">Can two people keep the same site?</summary><p data-ne="अहिले एउटा साइट एउटै उपकरणमा चल्छ। ब्याकअप फाइलबाट अर्को फोनमा सार्न सकिन्छ, तर दुई फोन आफैं मिल्दैनन्।">For now a site lives on one device. You can move it to another phone with a backup file, but two phones do not update each other.</p></details>
+    <details><summary data-ne="हिसाब एक्सेलमा लैजान मिल्छ?">Can I take the accounts to Excel?</summary><p data-ne="मिल्छ। खर्च र हाजिरी CSV फाइलमा डाउनलोड हुन्छ, जुन एक्सेलमा खुल्छ।">Yes. Cash and attendance download as CSV files, which Excel opens.</p></details>
+    <details><summary data-ne="खाता (अकाउन्ट) खोल्नुपर्छ?">Do I need an account?</summary><p data-ne="पर्दैन। साइटको नाम लेख्नुहोस् र सुरु गर्नुहोस्।">No. Type the name of your site and begin.</p></details>
+  </div>
+</section>
+
+<section class="end">
+  <h2 data-ne="आजको दिनबाट सुरु गर्नुहोस्।">Start with today.</h2>
+  <p id="today"></p>
+  <a class="btn light" href="app.html" data-ne="आफ्नो साइट सुरु गर्नुहोस्">Start your site</a>
+</section>
+</main>
+<footer>
+  <span class="brand" data-ne="ढलान">Dhalan</span>
+  <p data-ne="ढलान: छत हाल्ने दिन। साइटको सबैभन्दा लामो र सबैभन्दा सम्झिने दिन।">Dhalan (ढलान) is slab-casting day: the longest day on a site, and the one everyone remembers.</p>
+</footer>
+</body></html>
